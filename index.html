@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ozan | Educator & Web Developer</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Dark Mode Config -->
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-white text-slate-800 dark:bg-slate-900 dark:text-slate-100 transition duration-300">
+
+<!-- Navbar -->
+<nav
+  class="fixed top-0 w-full z-50
+         bg-white/70 dark:bg-slate-900/70
+         backdrop-blur-md border-b
+         border-slate-200/50 dark:border-slate-700/50">
+
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+
+    <!-- Logo / Name -->
+    <h1 class="font-bold text-xl tracking-tight">
+      Ozanptr<span class="text-sky-500">.</span>
+    </h1>
+
+    <!-- Menu -->
+    <div class="flex items-center gap-6">
+
+      <a href="#projects"
+        class="text-sm font-medium text-slate-700 dark:text-slate-200
+               hover:text-sky-500 transition">
+        Projects
+      </a>
+
+      <a href="#contact"
+        class="text-sm font-medium text-slate-700 dark:text-slate-200
+               hover:text-sky-500 transition">
+        Contact
+      </a>
+
+      <!-- Dark Mode Toggle -->
+      <button id="darkToggle"
+        class="w-10 h-10 flex items-center justify-center
+               rounded-full
+               bg-slate-200 dark:bg-slate-700
+               hover:bg-slate-300 dark:hover:bg-slate-600
+               transition">
+
+        <i id="themeIcon" class="bx bx-moon text-xl"></i>
+      </button>
+
+    </div>
+  </div>
+</nav>
+
+
+<!-- Hero -->
+<section data-aos="fade-up" data-aos-duration="1000" class="min-h-screen flex items-center pt-60 pb-20">
+  <div class="max-w-6xl mx-auto px-4 w-full
+              flex flex-col-reverse md:flex-row
+              items-center gap-10">
+
+    <div class="w-full md:w-1/2 text-center md:text-left">
+  <h2 class="text-4xl md:text-5xl font-bold mb-4">
+    Educator & <span class="text-sky-500">Web Developer</span>
+  </h2>
+
+  <p class="text-lg text-slate-600 dark:text-slate-300 mb-6">
+    Fokus pada pengembangan website pembelajaran matematika berbasis
+    Cognitive Theory of Multimedia Learning (CTML).
+  </p>
+
+  <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+    <a href="#projects"
+      class="px-6 py-3 bg-sky-500 text-white rounded-lg hover:bg-sky-600">
+      View Projects
+    </a>
+    <a href="source/CV.pdf"
+      class="px-6 py-3 border rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800">
+      Download CV
+    </a>
+  </div>
+    </div>
+
+    <div class="w-full md:w-1/2 flex justify-center">
+        <img src="source/Foto.jpeg" alt="Profile"
+             class="w-56 h-56 md:w-64 md:h-64
+            rounded-full object-cover shadow-lg">
+    </div>
+
+  </div>
+</section>
+
+<!-- About -->
+<section class="min-h-screen flex items-center py-20 bg-slate-50 dark:bg-slate-800">
+  <div class="max-w-6xl mx-auto px-4 w-full">
+
+    <!-- Heading -->
+    <div class="mb-12 text-center md:text-left">
+      <h3 class="text-3xl md:text-4xl font-bold mb-3">About Me</h3>
+      <p class="text-slate-600 dark:text-slate-300 max-w-xl">
+        Mengenal lebih dekat latar belakang dan fokus saya.
+      </p>
+    </div>
+
+    <!-- Content -->
+    <div class="grid md:grid-cols-2 gap-10 items-center">
+
+      <!-- Left: Description -->
+      <div>
+        <p class="text-slate-700 dark:text-slate-200 leading-relaxed mb-6">
+          Saya merupakan mahasiswa <span class="font-semibold text-sky-500">
+          Pendidikan Matematika</span> dan <span class="font-semibold text-sky-500">
+          Sistem Informasi</span> yang memiliki ketertarikan pada integrasi
+          teknologi dalam pembelajaran. 
+        </p>
+
+      </div>
+
+      <!-- Right: Highlights -->
+      <div class="grid gap-6">
+
+        <!-- Item -->
+        <div data-aos="zoom-in-left" data-aos-duration="1000" class="flex gap-4 items-start bg-white dark:bg-slate-900 p-5 rounded-xl shadow">
+          <div
+            class="w-12 h-12 flex items-center justify-center rounded-xl
+                   bg-sky-500/10 text-sky-500 text-2xl">
+            <i class="bx bx-book-reader"></i>
+          </div>
+          <div>
+            <h4 class="font-semibold text-lg mb-1">Educator</h4>
+            <p class="text-sm text-slate-600 dark:text-slate-300">
+              Berpengalaman dalam pengajaran matematika dan penyusunan
+              perangkat pembelajaran.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item -->
+        <div data-aos="zoom-in-right" data-aos-duration="1000" class="flex gap-4 items-start bg-white dark:bg-slate-900 p-5 rounded-xl shadow">
+          <div
+            class="w-12 h-12 flex items-center justify-center rounded-xl
+                   bg-emerald-500/10 text-emerald-500 text-2xl">
+            <i class="bx bx-code-alt"></i>
+          </div>
+          <div>
+            <h4 class="font-semibold text-lg mb-1">Web Developer</h4>
+            <p class="text-sm text-slate-600 dark:text-slate-300">
+              Mengembangkan website pembelajaran menggunakan HTML,
+              Tailwind CSS, dan JavaScript.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item -->
+        <div data-aos="zoom-in-left" data-aos-duration="1000" class="flex gap-4 items-start bg-white dark:bg-slate-900 p-5 rounded-xl shadow">
+          <div
+            class="w-12 h-12 flex items-center justify-center rounded-xl
+                   bg-purple-500/10 text-purple-500 text-2xl">
+            <i class="bx bx-brain"></i>
+          </div>
+          <div>
+            <h4 class="font-semibold text-lg mb-1">Research & CTML</h4>
+            <p class="text-sm text-slate-600 dark:text-slate-300">
+              Melakukan penelitian pengembangan (R&D) berbasis ADDIE
+              dengan pendekatan CTML.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Projects -->
+<section id="projects" class="min-h-screen flex items-center py-20">
+  <div class="max-w-6xl mx-auto px-4 w-full">
+
+    <!-- Heading -->
+    <div class="mb-12 text-center md:text-left">
+      <h3 class="text-3xl md:text-4xl font-bold mb-3">Projects</h3>
+      <p class="text-slate-600 dark:text-slate-300 max-w-xl">
+        Beberapa proyek pengembangan website pembelajaran dan aplikasi edukasi
+        yang saya kembangkan.
+      </p>
+    </div>
+
+    <!-- Grid -->
+    <div class="grid gap-8 sm:grid-cols-2 md:grid-cols-3">
+
+      <!-- Card 1 -->
+      <div data-aos="zoom-in-right" data-aos-duration="1000"
+        class="group bg-white dark:bg-slate-800 rounded-2xl p-6 shadow
+               hover:shadow-xl transition duration-300">
+
+        <!-- Icon -->
+        <div
+          class="w-12 h-12 mb-4 flex items-center justify-center rounded-xl
+                 bg-sky-500/10 text-sky-500 text-2xl">
+          <i class="bx bx-globe"></i>
+        </div>
+
+        <h4 class="font-semibold text-xl mb-2 group-hover:text-sky-500">
+          Website CTML
+        </h4>
+
+        <p class="text-sm text-slate-600 dark:text-slate-300 mb-4">
+          Website pembelajaran matematika berbasis Cognitive Theory of
+          Multimedia Learning (CTML).
+        </p>
+
+        <!-- Tags -->
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="text-xs px-3 py-1 rounded-full bg-sky-500/10 text-sky-500">
+            HTML
+          </span>
+          <span class="text-xs px-3 py-1 rounded-full bg-sky-500/10 text-sky-500">
+            Tailwind
+          </span>
+          <span class="text-xs px-3 py-1 rounded-full bg-sky-500/10 text-sky-500">
+            JavaScript
+          </span>
+        </div>
+
+        <!-- Action -->
+        <a href="https://modul-trigono.vercel.app/login.html"
+          class="inline-flex items-center gap-2 text-sm text-sky-500 hover:underline">
+          Explore Project
+          <i class="bx bx-right-arrow-alt"></i>
+        </a>
+      </div>
+
+      <!-- Card 2 -->
+      <div data-aos="zoom-in-left" data-aos-duration="1000"
+        class="group bg-white dark:bg-slate-800 rounded-2xl p-6 shadow
+               hover:shadow-xl transition duration-300">
+
+        <div
+          class="w-12 h-12 mb-4 flex items-center justify-center rounded-xl
+                 bg-emerald-500/10 text-emerald-500 text-2xl">
+          <i class="bx bx-task"></i>
+        </div>
+
+        <h4 class="font-semibold text-xl mb-2 group-hover:text-emerald-500">
+          Profil Lembaga
+        </h4>
+
+        <p class="text-sm text-slate-600 dark:text-slate-300 mb-4">
+          Pembuatan profil lembaga suatu majelis dengan gaya simple dan minimalis dengan nuansa islami
+        </p>
+
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="text-xs px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-500">
+            JavaScript
+          </span>
+          <span class="text-xs px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-500">
+            Tailwind
+          </span>
+        </div>
+
+        <a href="https://ar-raudhah-sda.vercel.app/index.html"
+          class="inline-flex items-center gap-2 text-sm text-emerald-500 hover:underline">
+          Explore Project
+          <i class="bx bx-right-arrow-alt"></i>
+        </a>
+      </div>
+
+      <!-- Card 3 -->
+      <div data-aos="zoom-in-right" data-aos-duration="1000"
+        class="group bg-white dark:bg-slate-800 rounded-2xl p-6 shadow
+               hover:shadow-xl transition duration-300">
+
+        <div
+          class="w-12 h-12 mb-4 flex items-center justify-center rounded-xl
+                 bg-purple-500/10 text-purple-500 text-2xl">
+          <i class="bx bx-book-open"></i>
+        </div>
+
+        <h4 class="font-semibold text-xl mb-2 group-hover:text-purple-500">
+          Media Pembelajaran Interaktif
+        </h4>
+
+        <p class="text-sm text-slate-600 dark:text-slate-300 mb-4">
+          Media pembelajaran materi bilangan fase D yang interaktif untuk siswa SMP dengan
+          pendekatan visual dengan fitur quiz.
+        </p>
+
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="text-xs px-3 py-1 rounded-full bg-purple-500/10 text-purple-500">
+            Canva
+          </span>
+          <span class="text-xs px-3 py-1 rounded-full bg-purple-500/10 text-purple-500">
+            UI/UX
+          </span>
+        </div>
+
+        <a href="https://web-pembelajaran.my.canva.site/website-materi-bilangan"
+          class="inline-flex items-center gap-2 text-sm text-purple-500 hover:underline">
+          Explore Project
+          <i class="bx bx-right-arrow-alt"></i>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- Contact -->
+<section id="contact" class="min-h-screen flex items-center py-20 bg-slate-50 dark:bg-slate-800">
+  <div class="max-w-6xl mx-auto px-4 w-full">
+    <h3 class="text-3xl font-bold mb-8">Contact Me</h3>
+
+    <div class="grid md:grid-cols-2 gap-10">
+      <!-- Info -->
+      <div>
+        <p class="text-slate-600 dark:text-slate-300 mb-4">
+          Tertarik kolaborasi di bidang pendidikan atau pengembangan web?
+          Silakan hubungi saya melalui form di samping.
+        </p>
+        <p class="mb-2"><strong>Email:</strong> fznptr15@gmail.com</p>
+        <p><strong>Role:</strong> Educator & Web Developer</p>
+      </div>
+
+      <!-- Form -->
+      <form data-aos="fade-up" data-aos-duration="1000"
+        id="contactForm"
+        class="bg-white dark:bg-slate-900 p-6 rounded-xl shadow space-y-4"
+      >
+        <!-- Web3Forms Access Key -->
+        <input type="hidden" name="access_key" value="75cc413d-6c57-4d63-8ca6-0551e0fc779d">
+        <input type="hidden" name="subject" value="Pesan dari Portfolio">
+
+        <div>
+          <label class="text-sm">Nama</label>
+          <input
+            type="text"
+            name="name"
+            required
+            placeholder="Nama lengkap"
+            class="w-full mt-1 px-4 py-2 rounded-lg border dark:border-slate-700
+                   bg-transparent focus:outline-none focus:ring-2 focus:ring-sky-500"
+          >
+        </div>
+
+        <div>
+          <label class="text-sm">Email</label>
+          <input
+            type="email"
+            name="email"
+            required
+            placeholder="email@example.com"
+            class="w-full mt-1 px-4 py-2 rounded-lg border dark:border-slate-700
+                   bg-transparent focus:outline-none focus:ring-2 focus:ring-sky-500"
+          >
+        </div>
+
+        <div>
+          <label class="text-sm">Pesan</label>
+          <textarea
+            name="message"
+            rows="4"
+            required
+            placeholder="Tulis pesan..."
+            class="w-full mt-1 px-4 py-2 rounded-lg border dark:border-slate-700
+                   bg-transparent focus:outline-none focus:ring-2 focus:ring-sky-500"
+          ></textarea>
+        </div>
+
+        <button
+          type="submit"
+          id="submitBtn"
+          class="w-full py-3 bg-sky-500 text-white rounded-lg
+                 hover:bg-sky-600 transition flex justify-center items-center gap-2"
+        >
+          Kirim Pesan
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <!-- TOAST NOTIFICATION -->
+<div
+  id="toast"
+  class="fixed top-6 right-6 z-50 hidden items-center gap-3
+         bg-white dark:bg-slate-900 text-slate-800 dark:text-white
+         px-5 py-4 rounded-xl shadow-lg border dark:border-slate-700
+         animate-slide-in"
+>
+  <i id="toastIcon" class="bx bx-check-circle text-2xl text-green-500"></i>
+  <p id="toastMessage" class="text-sm font-medium"></p>
+</div>
+
+</section>
+
+<style>
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-slide-in {
+  animation: slideIn 0.4s ease forwards;
+}
+</style>
+
+<script>
+  const form = document.getElementById("contactForm");
+  const toast = document.getElementById("toast");
+  const toastMessage = document.getElementById("toastMessage");
+  const toastIcon = document.getElementById("toastIcon");
+  const submitBtn = document.getElementById("submitBtn");
+
+  function showToast(message, success = true) {
+    toastMessage.textContent = message;
+
+    if (success) {
+      toastIcon.className = "bx bx-check-circle text-2xl text-green-500";
+    } else {
+      toastIcon.className = "bx bx-x-circle text-2xl text-red-500";
+    }
+
+    toast.classList.remove("hidden");
+    toast.classList.add("flex");
+
+    setTimeout(() => {
+      toast.classList.add("hidden");
+      toast.classList.remove("flex");
+    }, 3000);
+  }
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = "Mengirim...";
+
+    const formData = new FormData(form);
+
+    try {
+      const res = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        body: formData
+      });
+
+      const data = await res.json();
+
+      if (data.success) {
+        showToast("Pesan berhasil terkirim ", true);
+        form.reset();
+      } else {
+        showToast("Gagal mengirim pesan ", false);
+      }
+    } catch (error) {
+      showToast("Terjadi kesalahan jaringan ", false);
+    }
+
+    submitBtn.disabled = false;
+    submitBtn.textContent = "Kirim Pesan";
+  });
+</script>
+
+
+
+
+
+<!-- Footer -->
+<footer class="bg-white dark:bg-slate-900 border-t
+               border-slate-200 dark:border-slate-700">
+
+  <div class="max-w-6xl mx-auto px-4 py-10">
+
+    <div class="flex flex-col md:flex-row
+                items-center justify-between gap-6">
+
+      <!-- Left -->
+      <div class="text-center md:text-left">
+        <h4 class="font-semibold text-lg">
+          Ozanptr<span class="text-sky-500">.</span>
+        </h4>
+        <p class="text-sm text-slate-600 dark:text-slate-400">
+          Educator & Web Developer
+        </p>
+      </div>
+
+      <!-- Social Media -->
+      <div class="flex items-center gap-4">
+
+        <a href="https://www.instagram.com/ozanptr_?igsh=MWpramtwd2docWZucg=="
+          aria-label="Instagram"
+          class="w-10 h-10 flex items-center justify-center
+                 rounded-full bg-slate-200 dark:bg-slate-700
+                 hover:bg-sky-500 hover:text-white
+                 transition">
+          <i class="bx bxl-instagram text-xl"></i>
+        </a>
+
+        <a href="https://www.tiktok.com/@ozanptr?_r=1&_t=ZS-92izwRUcMxL"
+          aria-label="TikTok"
+          class="w-10 h-10 flex items-center justify-center
+                 rounded-full bg-slate-200 dark:bg-slate-700
+                 hover:bg-sky-500 hover:text-white
+                 transition">
+          <i class="bx bxl-tiktok text-xl"></i>
+        </a>
+
+        <a href="https://youtube.com/@ozanptr?si=vWaZBPpo18cyeKB8"
+          aria-label="YouTube"
+          class="w-10 h-10 flex items-center justify-center
+                 rounded-full bg-slate-200 dark:bg-slate-700
+                 hover:bg-sky-500 hover:text-white
+                 transition">
+          <i class="bx bxl-youtube text-xl"></i>
+        </a>
+
+      </div>
+    </div>
+
+    <!-- Bottom -->
+    <div class="mt-8 text-center text-sm
+                text-slate-500 dark:text-slate-400">
+      © 2026 Ozanptr. All rights reserved.
+    </div>
+
+  </div>
+</footer>
+
+
+
+<script src="js/darkmode.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+</body>
+</html>
